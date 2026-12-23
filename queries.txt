@@ -1,0 +1,7 @@
+﻿from tickets.models import Ticket
+
+# Query 1: All high priority tickets
+Ticket.objects.filter(priority='High')
+
+# Query 2: Count tickets in Hardware category
+Ticket.objects.filter(category__name='hardware').count()
